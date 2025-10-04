@@ -1,0 +1,775 @@
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Siargao Island — Discover Paradise</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <meta name="description" content="Plan your dream escape to Siargao Island. Surf Cloud 9, kayak Sugba Lagoon, and hop between Naked, Daku, and Guyam—crafted itineraries, guides, and local insights.">
+  <style>
+    :root { color-scheme: dark; }
+    html, body { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, 'Apple Color Emoji','Segoe UI Emoji'; }
+  </style>
+</head>
+<body class="min-h-screen bg-neutral-950 text-neutral-100 antialiased selection:bg-emerald-500/30 selection:text-white">
+  <!-- NAVBAR -->
+  <header id="site-nav" class="fixed inset-x-0 top-0 z-50 transition-all">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <nav class="flex items-center justify-between py-4">
+        <a href="#" class="flex items-center gap-3">
+          <div class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-gradient-to-br from-emerald-400 to-cyan-500 ring-1 ring-white/20 shadow-lg shadow-emerald-500/20">
+            <i data-lucide="waves" class="h-5 w-5 text-neutral-900"></i>
+          </div>
+          <span class="text-lg font-semibold tracking-tight">Siargao</span>
+        </a>
+        <ul class="hidden md:flex items-center gap-8 text-sm font-medium text-neutral-300">
+          <li><a href="#home" class="hover:text-white/90 transition">Home</a></li>
+          <li><a href="#destinations" class="hover:text-white/90 transition">Destinations</a></li>
+          <li><a href="#experiences" class="hover:text-white/90 transition">Experiences</a></li>
+          <li><a href="#gallery" class="hover:text-white/90 transition">Gallery</a></li>
+          <li><a href="#stories" class="hover:text-white/90 transition">Stories</a></li>
+          <li><a href="#contact" class="hover:text-white/90 transition">Contact</a></li>
+        </ul>
+        <div class="flex items-center gap-3">
+          <button class="hidden sm:inline-flex items-center gap-2 rounded-full bg-white/5 px-4 py-2 text-sm font-medium text-white/90 ring-1 ring-white/10 hover:bg-white/10 transition">
+            <i data-lucide="search" class="h-4 w-4"></i>
+            Search
+          </button>
+          <a href="#packages" class="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-emerald-400 to-sky-500 px-4 py-2 text-sm font-semibold text-neutral-950 tracking-tight hover:from-emerald-300 hover:to-sky-400 transition shadow-lg shadow-emerald-500/10">
+            <i data-lucide="plane" class="h-4 w-4"></i>
+            Plan Trip
+          </a>
+          <button id="menuBtn" class="md:hidden inline-flex h-9 w-9 items-center justify-center rounded-lg ring-1 ring-white/10 bg-white/5 hover:bg-white/10 transition">
+            <i data-lucide="menu" class="h-5 w-5"></i>
+          </button>
+        </div>
+      </nav>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="md:hidden hidden border-t border-white/10 bg-neutral-950/90 backdrop-blur supports-[backdrop-filter]:bg-neutral-950/60">
+      <div class="mx-auto max-w-7xl px-4 py-4">
+        <ul class="grid gap-3 text-sm">
+          <li><a href="#home" class="block rounded-lg px-3 py-2 hover:bg-white/5">Home</a></li>
+          <li><a href="#destinations" class="block rounded-lg px-3 py-2 hover:bg-white/5">Destinations</a></li>
+          <li><a href="#experiences" class="block rounded-lg px-3 py-2 hover:bg-white/5">Experiences</a></li>
+          <li><a href="#gallery" class="block rounded-lg px-3 py-2 hover:bg-white/5">Gallery</a></li>
+          <li><a href="#stories" class="block rounded-lg px-3 py-2 hover:bg-white/5">Stories</a></li>
+          <li><a href="#contact" class="block rounded-lg px-3 py-2 hover:bg-white/5">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="relative isolate pt-28">
+    <div class="absolute inset-0 -z-10">
+      <img src="1.jpg" alt="Siargao tropical backdrop" class="h-full w-full object-cover">
+      <div class="absolute inset-0 bg-gradient-to-t from-neutral-950 via-neutral-950/60 to-transparent"></div>
+      <div class="absolute inset-0 bg-[radial-gradient(1000px_400px_at_10%_10%,rgba(16,185,129,0.15),transparent)]"></div>
+    </div>
+
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <!-- Left content -->
+        <div class="lg:col-span-7">
+          <div class="flex flex-col gap-6">
+            <div class="inline-flex items-center gap-2 rounded-full bg-white/5 px-3 py-1 text-xs font-medium text-white/80 ring-1 ring-white/10 w-max">
+              <i data-lucide="sparkles" class="h-3.5 w-3.5 text-emerald-400"></i>
+              Your gateway to the Philippines’ surfing capital
+            </div>
+            <h1 class="text-5xl sm:text-6xl lg:text-7xl font-semibold tracking-tight">
+              Travel<br class="hidden sm:block">
+              <span class="bg-gradient-to-r from-emerald-300 to-sky-400 bg-clip-text text-transparent">Discover Siargao</span>
+            </h1>
+            <p class="max-w-2xl text-base sm:text-lg text-neutral-300">
+              Surf world-famous Cloud 9, drift across turquoise lagoons, and hop between powder-sand islets.
+              Build a tailored escape with flexible itineraries, local guides, and handpicked stays.
+            </p>
+            <div class="flex flex-wrap items-center gap-3">
+              <a href="#destinations" class="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-emerald-400 to-sky-500 px-5 py-3 text-sm font-semibold text-neutral-950 tracking-tight hover:from-emerald-300 hover:to-sky-400 transition shadow-lg shadow-emerald-500/10">
+                <i data-lucide="compass" class="h-4 w-4"></i>
+                Get Started
+              </a>
+              <a href="#gallery" class="inline-flex items-center gap-2 rounded-full bg-white/5 px-5 py-3 text-sm font-medium text-white/90 ring-1 ring-white/10 hover:bg-white/10 transition">
+                <i data-lucide="play-circle" class="h-4 w-4"></i>
+                Watch Highlights
+              </a>
+              <div class="flex items-center gap-2 text-sm text-neutral-300">
+                <i data-lucide="star" class="h-4 w-4 text-amber-400"></i>
+                <span>4.9/5 <span class="text-neutral-500">by 3k+ travelers</span></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social & stats -->
+          <div class="mt-10 flex items-center justify-between">
+            <div class="hidden sm:flex flex-col gap-3">
+              <a href="#" class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-white/5 ring-1 ring-white/10 hover:bg-white/10 transition"><i data-lucide="instagram" class="h-5 w-5"></i></a>
+              <a href="#" class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-white/5 ring-1 ring-white/10 hover:bg-white/10 transition"><i data-lucide="facebook" class="h-5 w-5"></i></a>
+              <a href="#" class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-white/5 ring-1 ring-white/10 hover:bg-white/10 transition"><i data-lucide="youtube" class="h-5 w-5"></i></a>
+            </div>
+            <div class="flex-1"></div>
+            <div class="flex items-center gap-6">
+              <div class="text-sm text-neutral-400">Customers rate: <span class="text-white">Excellent</span></div>
+              <div class="text-sm text-neutral-400">Average score <span class="text-white">4.9/5</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right media column -->
+        <div class="lg:col-span-5">
+          <div class="relative">
+            <!-- Feature card -->
+            <div class="relative rounded-2xl overflow-hidden ring-1 ring-white/10 bg-white/5 backdrop-blur">
+              <img id="featureImage" src="2.jpg" alt="Cloud 9 Boardwalk" class="h-72 sm:h-96 w-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-neutral-950/60 to-transparent"></div>
+              <div class="absolute bottom-0 left-0 right-0 p-4 sm:p-5 flex items-center justify-between">
+                <div>
+                  <h3 class="text-lg font-semibold tracking-tight">Cloud 9 Boardwalk</h3>
+                  <p class="text-sm text-neutral-300">Golden hour at the surf capital</p>
+                </div>
+                <div class="inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 text-xs ring-1 ring-white/10">
+                  <i data-lucide="map-pin" class="h-3.5 w-3.5 text-emerald-300"></i>
+                  General Luna
+                </div>
+              </div>
+            </div>
+
+            <!-- Thumbnails -->
+            <div class="mt-4 grid grid-cols-4 gap-3">
+              <button data-img="3.jpg" data-title="Sugba Lagoon" data-sub="Emerald waters, quiet coves" class="group rounded-xl overflow-hidden ring-1 ring-white/10 hover:ring-white/20 transition">
+                <img src="3.jpg" alt="Sugba Lagoon" class="h-20 w-full object-cover">
+                <div class="hidden sm:block p-2 text-xs text-neutral-300 bg-white/5">Sugba</div>
+              </button>
+              <button data-img="4.jpg" data-title="Magpupungko Pools" data-sub="Crystal tide pools" class="group rounded-xl overflow-hidden ring-1 ring-white/10 hover:ring-white/20 transition">
+                <img src="4.jpg" alt="Magpupungko" class="h-20 w-full object-cover">
+                <div class="hidden sm:block p-2 text-xs text-neutral-300 bg-white/5">Magpupungko</div>
+              </button>
+              <button data-img="5.jpg" data-title="Naked, Daku &amp; Guyam" data-sub="Iconic tri-island hop" class="group rounded-xl overflow-hidden ring-1 ring-white/10 hover:ring-white/20 transition">
+                <img src="5.jpg" alt="Tri-Island" class="h-20 w-full object-cover">
+                <div class="hidden sm:block p-2 text-xs text-neutral-300 bg-white/5">Island Hop</div>
+              </button>
+              <button data-img="6.jpg" data-title="Maasin Palm" data-sub="Rope swing paradise" class="group rounded-xl overflow-hidden ring-1 ring-white/10 hover:ring-white/20 transition">
+                <img src="6.jpg" alt="Maasin" class="h-20 w-full object-cover">
+                <div class="hidden sm:block p-2 text-xs text-neutral-300 bg-white/5">Maasin</div>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESTINATIONS -->
+  <section id="destinations" class="relative py-20">
+    <div class="absolute inset-0 -z-10 bg-[radial-gradient(800px_300px_at_90%_20%,rgba(56,189,248,0.10),transparent)]"></div>
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex items-end justify-between gap-6">
+        <div>
+          <p class="text-xs font-medium text-emerald-300">Signature Spots</p>
+          <h2 class="mt-2 text-3xl sm:text-4xl font-semibold tracking-tight">Top Destinations</h2>
+          <p class="mt-2 text-neutral-300 max-w-2xl">Handpicked locations to anchor your itinerary—surf, lagoons, caves, and sandbars.</p>
+        </div>
+        <a href="#packages" class="hidden sm:inline-flex items-center gap-2 rounded-full bg-white/5 px-4 py-2 text-sm font-medium ring-1 ring-white/10 hover:bg-white/10 transition">
+          Explore Packages <i data-lucide="arrow-right" class="h-4 w-4"></i>
+        </a>
+      </div>
+
+      <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Card -->
+        <article class="group relative overflow-hidden rounded-2xl ring-1 ring-white/10 bg-white/5">
+          <img src="7.jpg" alt="Cloud 9" class="h-56 w-full object-cover transition group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-neutral-950/70 via-neutral-950/0 to-transparent"></div>
+          <div class="absolute bottom-0 p-5">
+            <div class="inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 text-xs ring-1 ring-white/10 mb-2">
+              <i data-lucide="wind" class="h-3.5 w-3.5 text-emerald-300"></i> Surf
+            </div>
+            <h3 class="text-xl font-semibold tracking-tight">Cloud 9</h3>
+            <p class="text-sm text-neutral-300">World-class right-hand reef break</p>
+          </div>
+        </article>
+
+        <article class="group relative overflow-hidden rounded-2xl ring-1 ring-white/10 bg-white/5">
+          <img src="8.jpg" alt="Sugba Lagoon" class="h-56 w-full object-cover transition group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-neutral-950/70 via-neutral-950/0 to-transparent"></div>
+          <div class="absolute bottom-0 p-5">
+            <div class="inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 text-xs ring-1 ring-white/10 mb-2">
+              <i data-lucide="canoe" class="h-3.5 w-3.5 text-emerald-300"></i> Lagoon
+            </div>
+            <h3 class="text-xl font-semibold tracking-tight">Sugba Lagoon</h3>
+            <p class="text-sm text-neutral-300">Emerald water and paddle routes</p>
+          </div>
+        </article>
+
+        <article class="group relative overflow-hidden rounded-2xl ring-1 ring-white/10 bg-white/5">
+          <img src="9.jpg" alt="Island Hopping" class="h-56 w-full object-cover transition group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-neutral-950/70 via-neutral-950/0 to-transparent"></div>
+          <div class="absolute bottom-0 p-5">
+            <div class="inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 text-xs ring-1 ring-white/10 mb-2">
+              <i data-lucide="ship" class="h-3.5 w-3.5 text-emerald-300"></i> Islands
+            </div>
+            <h3 class="text-xl font-semibold tracking-tight">Naked • Daku • Guyam</h3>
+            <p class="text-sm text-neutral-300">The iconic tri-island circuit</p>
+          </div>
+        </article>
+
+        <article class="group relative overflow-hidden rounded-2xl ring-1 ring-white/10 bg-white/5">
+          <img src="10.jpg" alt="Magpupungko" class="h-56 w-full object-cover transition group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-neutral-950/70 via-neutral-950/0 to-transparent"></div>
+          <div class="absolute bottom-0 p-5">
+            <div class="inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 text-xs ring-1 ring-white/10 mb-2">
+              <i data-lucide="gem" class="h-3.5 w-3.5 text-emerald-300"></i> Tide Pools
+            </div>
+            <h3 class="text-xl font-semibold tracking-tight">Magpupungko</h3>
+            <p class="text-sm text-neutral-300">Clear pools at low tide</p>
+          </div>
+        </article>
+
+        <article class="group relative overflow-hidden rounded-2xl ring-1 ring-white/10 bg-white/5">
+          <img src="11.jpg" alt="Maasin" class="h-56 w-full object-cover transition group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-neutral-950/70 via-neutral-950/0 to-transparent"></div>
+          <div class="absolute bottom-0 p-5">
+            <div class="inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 text-xs ring-1 ring-white/10 mb-2">
+              <i data-lucide="tree-pine" class="h-3.5 w-3.5 text-emerald-300"></i> River
+            </div>
+            <h3 class="text-xl font-semibold tracking-tight">Maasin Palm Swing</h3>
+            <p class="text-sm text-neutral-300">Rope swing over jade waters</p>
+          </div>
+        </article>
+
+        <article class="group relative overflow-hidden rounded-2xl ring-1 ring-white/10 bg-white/5">
+          <img src="12.jpg" alt="Tayangban Cave" class="h-56 w-full object-cover transition group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-neutral-950/70 via-neutral-950/0 to-transparent"></div>
+          <div class="absolute bottom-0 p-5">
+            <div class="inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 text-xs ring-1 ring-white/10 mb-2">
+              <i data-lucide="flashlight" class="h-3.5 w-3.5 text-emerald-300"></i> Cave
+            </div>
+            <h3 class="text-xl font-semibold tracking-tight">Tayangban</h3>
+            <p class="text-sm text-neutral-300">Grotto &amp; underground river</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCES / PACKAGES -->
+  <section id="experiences" class="py-20">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex items-end justify-between gap-6">
+        <div>
+          <p class="text-xs font-medium text-emerald-300">Curated Days</p>
+          <h2 class="mt-2 text-3xl sm:text-4xl font-semibold tracking-tight">Experiences &amp; Packages</h2>
+          <p class="mt-2 text-neutral-300 max-w-2xl">Flexible start times, small groups, eco-first operations, and local pros.</p>
+        </div>
+        <div class="hidden sm:flex items-center gap-2 text-sm text-neutral-300">
+          <i data-lucide="shield-check" class="h-4 w-4 text-emerald-300"></i> Free cancellations up to 48h
+        </div>
+      </div>
+
+      <div id="packages" class="mt-10 grid md:grid-cols-3 gap-6">
+        <!-- Package 1 -->
+        <div class="relative rounded-2xl ring-1 ring-white/10 bg-white/5 p-6">
+          <div class="flex items-center justify-between">
+            <h3 class="text-xl font-semibold tracking-tight">Surf Starter</h3>
+            <span class="inline-flex items-center gap-1 rounded-full bg-emerald-400/15 text-emerald-300 px-3 py-1 text-xs ring-1 ring-emerald-300/20">
+              <i data-lucide="wave-square" class="h-3.5 w-3.5"></i> Beginner
+            </span>
+          </div>
+          <p class="mt-2 text-sm text-neutral-300">2-hr lesson, board rental, photos.</p>
+          <div class="mt-5 flex items-baseline gap-2">
+            <span class="text-3xl font-semibold tracking-tight">₱1,900</span>
+            <span class="text-xs text-neutral-400">per guest</span>
+          </div>
+          <ul class="mt-5 space-y-3 text-sm text-neutral-300">
+            <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-emerald-400"></i> ISA-certified coach</li>
+            <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-emerald-400"></i> Reef-safe gear</li>
+            <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-emerald-400"></i> Small groups (max 4)</li>
+          </ul>
+          <a href="#contact" class="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-emerald-400 to-sky-500 px-5 py-3 text-sm font-semibold text-neutral-950 tracking-tight hover:from-emerald-300 hover:to-sky-400 transition">Book Now <i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+        </div>
+
+        <!-- Package 2 -->
+        <div class="relative rounded-2xl ring-1 ring-white/10 bg-white/5 p-6">
+          <div class="flex items-center justify-between">
+            <h3 class="text-xl font-semibold tracking-tight">Island Hop Classic</h3>
+            <span class="inline-flex items-center gap-1 rounded-full bg-sky-400/15 text-sky-300 px-3 py-1 text-xs ring-1 ring-sky-300/20">
+              <i data-lucide="ship" class="h-3.5 w-3.5"></i> Best Seller
+            </span>
+          </div>
+          <p class="mt-2 text-sm text-neutral-300">Naked, Daku &amp; Guyam with beach lunch.</p>
+          <div class="mt-5 flex items-baseline gap-2">
+            <span class="text-3xl font-semibold tracking-tight">₱2,400</span>
+            <span class="text-xs text-neutral-400">per guest</span>
+          </div>
+          <ul class="mt-5 space-y-3 text-sm text-neutral-300">
+            <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-emerald-400"></i> Private banca</li>
+            <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-emerald-400"></i> Fresh seafood lunch</li>
+            <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-emerald-400"></i> Snorkel sets</li>
+          </ul>
+          <a href="#contact" class="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-emerald-400 to-sky-500 px-5 py-3 text-sm font-semibold text-neutral-950 tracking-tight hover:from-emerald-300 hover:to-sky-400 transition">Book Now <i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+        </div>
+
+        <!-- Package 3 -->
+        <div class="relative rounded-2xl ring-1 ring-white/10 bg-white/5 p-6">
+          <div class="flex items-center justify-between">
+            <h3 class="text-xl font-semibold tracking-tight">Lagoon &amp; Caves</h3>
+            <span class="inline-flex items-center gap-1 rounded-full bg-violet-400/15 text-violet-300 px-3 py-1 text-xs ring-1 ring-violet-300/20">
+              <i data-lucide="route" class="h-3.5 w-3.5"></i> Adventure
+            </span>
+          </div>
+          <p class="mt-2 text-sm text-neutral-300">Sugba Lagoon + Tayangban Cave swim.</p>
+          <div class="mt-5 flex items-baseline gap-2">
+            <span class="text-3xl font-semibold tracking-tight">₱2,900</span>
+            <span class="text-xs text-neutral-400">per guest</span>
+          </div>
+          <ul class="mt-5 space-y-3 text-sm text-neutral-300">
+            <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-emerald-400"></i> Kayak or SUP</li>
+            <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-emerald-400"></i> Safety gear included</li>
+            <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-emerald-400"></i> Eco fees covered</li>
+          </ul>
+          <a href="#contact" class="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-emerald-400 to-sky-500 px-5 py-3 text-sm font-semibold text-neutral-950 tracking-tight hover:from-emerald-300 hover:to-sky-400 transition">Book Now <i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHTS WITH CHART -->
+  <section class="py-20">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-10 items-start">
+        <div>
+          <p class="text-xs font-medium text-emerald-300">Plan Smart</p>
+          <h2 class="mt-2 text-3xl sm:text-4xl font-semibold tracking-tight">Best Time To Visit</h2>
+          <p class="mt-3 text-neutral-300">Peak surf swells arrive Aug–Nov. Lagoons and island hops are calmest Mar–Jun. Use the monthly trend to pick your sweet spot.</p>
+          <div class="mt-6 grid grid-cols-3 gap-4">
+            <div class="rounded-xl bg-white/5 ring-1 ring-white/10 p-4">
+              <div class="text-sm text-neutral-400">Avg Temp</div>
+              <div class="mt-1 text-2xl font-semibold tracking-tight">28°C</div>
+            </div>
+            <div class="rounded-xl bg-white/5 ring-1 ring-white/10 p-4">
+              <div class="text-sm text-neutral-400">Water</div>
+              <div class="mt-1 text-2xl font-semibold tracking-tight">27–30°C</div>
+            </div>
+            <div class="rounded-xl bg-white/5 ring-1 ring-white/10 p-4">
+              <div class="text-sm text-neutral-400">Sunny Days</div>
+              <div class="mt-1 text-2xl font-semibold tracking-tight">~20/mo</div>
+            </div>
+          </div>
+        </div>
+        <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-5">
+          <h3 class="text-lg font-semibold tracking-tight">Seasonal Visitors</h3>
+          <p class="text-sm text-neutral-300">Monthly interest based on bookings</p>
+          <div class="mt-4 relative h-60">
+            <div class="absolute inset-0">
+              <canvas id="visitorsChart"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="py-20">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex items-end justify-between gap-6">
+        <div>
+          <p class="text-xs font-medium text-emerald-300">See The Vibe</p>
+          <h2 class="mt-2 text-3xl sm:text-4xl font-semibold tracking-tight">Gallery</h2>
+          <p class="mt-2 text-neutral-300 max-w-2xl">A look at sunrises, reef lines, and jungle swims.</p>
+        </div>
+        <a href="#" class="hidden sm:inline-flex items-center gap-2 rounded-full bg-white/5 px-4 py-2 text-sm font-medium ring-1 ring-white/10 hover:bg-white/10 transition">Open Album <i data-lucide="external-link" class="h-4 w-4"></i></a>
+      </div>
+
+      <div class="mt-10 columns-1 sm:columns-2 lg:columns-3 gap-4 space-y-4">
+        <img class="w-full rounded-xl ring-1 ring-white/10" src="13.jpg" alt="Palm-fringed road">
+        <img class="w-full rounded-xl ring-1 ring-white/10" src="16.jpg" alt="Reef pass">
+        <img class="w-full rounded-xl ring-1 ring-white/10" src="15.jpg" alt="Sunset surf">
+        <img class="w-full rounded-xl ring-1 ring-white/10" src="1.jpg" alt="Lagoon kayak">
+        <img class="w-full rounded-xl ring-1 ring-white/10" src="17.jpg" alt="Island sandbar">
+        <img class="w-full rounded-xl ring-1 ring-white/10" src="18.jpg" alt="Boardwalk">
+      </div>
+    </div>
+  </section>
+
+  <!-- STORIES / BLOG -->
+  <section id="stories" class="py-20">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex items-end justify-between gap-6">
+        <div>
+          <p class="text-xs font-medium text-emerald-300">Field Notes</p>
+          <h2 class="mt-2 text-3xl sm:text-4xl font-semibold tracking-tight">Traveler Stories</h2>
+          <p class="mt-2 text-neutral-300 max-w-2xl">Tips, packing lists, and surf diaries from the island.</p>
+        </div>
+        <a href="#" class="hidden sm:inline-flex items-center gap-2 rounded-full bg-white/5 px-4 py-2 text-sm font-medium ring-1 ring-white/10 hover:bg-white/10 transition">Read All <i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+      </div>
+
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <article class="rounded-2xl ring-1 ring-white/10 bg-white/5 overflow-hidden">
+          <img src="19.jpg" alt="Surf diary" class="h-44 w-full object-cover">
+          <div class="p-5">
+            <div class="text-xs text-neutral-400">8 min read</div>
+            <h3 class="mt-2 text-lg font-semibold tracking-tight">First Reef: From Whitewash to Green Rooms</h3>
+            <p class="mt-2 text-sm text-neutral-300">How to pick tides, channels, and boards for your first Cloud 9 session.</p>
+            <a href="#" class="mt-3 inline-flex items-center gap-2 text-sm text-emerald-300 hover:text-emerald-200">Continue <i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+          </div>
+        </article>
+
+        <article class="rounded-2xl ring-1 ring-white/10 bg-white/5 overflow-hidden">
+          <img src="20.jpg" alt="Island hop" class="h-44 w-full object-cover">
+          <div class="p-5">
+            <div class="text-xs text-neutral-400">5 min read</div>
+            <h3 class="mt-2 text-lg font-semibold tracking-tight">Island Hop Playbook: Beat the Crowds</h3>
+            <p class="mt-2 text-sm text-neutral-300">Departures, wind windows, and best sandbar picnic spots.</p>
+            <a href="#" class="mt-3 inline-flex items-center gap-2 text-sm text-emerald-300 hover:text-emerald-200">Continue <i data-lucide="arrow-right" class="h-4 w-"></i></a>
+          </div>
+        </article>
+
+        <article class="rounded-2xl ring-1 ring-white/10 bg-white/5 overflow-hidden">
+          <img src="21.jpg" alt="Cave swim" class="h-44 w-full object-cover">
+          <div class="p-5">
+            <div class="text-xs text-neutral-400">6 min read</div>
+            <h3 class="mt-2 text-lg font-semibold tracking-tight">Caves &amp; Lagoons: Safety Made Simple</h3>
+            <p class="mt-2 text-sm text-neutral-300">Footwear, lighting, and guide etiquette to keep adventures smooth.</p>
+            <a href="#" class="mt-3 inline-flex items-center gap-2 text-sm text-emerald-300 hover:text-emerald-200">Continue <i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="py-20">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="text-center">
+        <p class="text-xs font-medium text-emerald-300">Trusted By Travelers</p>
+        <h2 class="mt-2 text-3xl sm:text-4xl font-semibold tracking-tight">What Guests Say</h2>
+      </div>
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-6">
+          <div class="flex items-center justify-between">
+            <div class="flex -space-x-2">
+              <img class="h-8 w-8 rounded-full ring-2 ring-neutral-900" src="22.jpg" alt="Guest 1">
+              <img class="h-8 w-8 rounded-full ring-2 ring-neutral-900" src="23.jpg" alt="Guest 2">
+            </div>
+            <div class="flex items-center gap-1 text-amber-400">
+              <i data-lucide="star" class="h-4 w-4"></i><i data-lucide="star" class="h-4 w-4"></i><i data-lucide="star" class="h-4 w-4"></i><i data-lucide="star" class="h-4 w-4"></i><i data-lucide="star" class="h-4 w-4"></i>
+            </div>
+          </div>
+          <p class="mt-4 text-sm text-neutral-300">Flawless planning. We surfed glassy peelers at sunrise and had Sugba Lagoon almost to ourselves. Worth every peso.</p>
+          <div class="mt-4 text-xs text-neutral-400">— Couple from Singapore</div>
+        </div>
+
+        <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-6">
+          <div class="flex items-center justify-between">
+            <div class="flex -space-x-2">
+              <img class="h-8 w-8 rounded-full ring-2 ring-neutral-900" src="24.jpg" alt="Guest 3">
+              <img class="h-8 w-8 rounded-full ring-2 ring-neutral-900" src="25.jpg" alt="Guest 4">
+            </div>
+            <div class="flex items-center gap-1 text-amber-400">
+              <i data-lucide="star" class="h-4 w-4"></i><i data-lucide="star" class="h-4 w-4"></i><i data-lucide="star" class="h-4 w-4"></i><i data-lucide="star" class="h-4 w-4"></i><i data-lucide="star-half" class="h-4 w-4"></i>
+            </div>
+          </div>
+          <p class="mt-4 text-sm text-neutral-300">The island hop lunch was the freshest seafood I’ve ever had. Team was friendly and safety-focused.</p>
+          <div class="mt-4 text-xs text-neutral-400">— Friends from Japan</div>
+        </div>
+
+        <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-6">
+          <div class="flex items-center justify-between">
+            <div class="flex -space-x-2">
+              <img class="h-8 w-8 rounded-full ring-2 ring-neutral-900" src="26.jpg" alt="Guest 5">
+              <img class="h-8 w-8 rounded-full ring-2 ring-neutral-900" src="27.jpg" alt="Guest 6">
+            </div>
+            <div class="flex items-center gap-1 text-amber-400">
+              <i data-lucide="star" class="h-4 w-4"></i><i data-lucide="star" class="h-4 w-4"></i><i data-lucide="star" class="h-4 w-4"></i><i data-lucide="star" class="h-4 w-4"></i><i data-lucide="star" class="h-4 w-4"></i>
+            </div>
+          </div>
+          <p class="mt-4 text-sm text-neutral-300">Seamless from airport pickup to last sunset. Our guide felt like a friend showing us secret spots.</p>
+          <div class="mt-4 text-xs text-neutral-400">— Family from Australia</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-20">
+    <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+      <div class="text-center">
+        <p class="text-xs font-medium text-emerald-300">Need Answers?</p>
+        <h2 class="mt-2 text-3xl sm:text-4xl font-semibold tracking-tight">FAQ</h2>
+      </div>
+      <div class="mt-10 space-y-4">
+        <div class="rounded-xl bg-white/5 ring-1 ring-white/10">
+          <button class="faq-toggle w-full flex items-center justify-between px-5 py-4 text-left">
+            <span class="font-medium">When is surf season in Siargao?</span>
+            <i data-lucide="plus" class="h-5 w-5 text-neutral-400"></i>
+          </button>
+          <div class="faq-content hidden px-5 pb-5 text-sm text-neutral-300">
+            Prime swells arrive August–November, with consistent waves into early March. Beginners find mellow rollers year-round at protected breaks.
+          </div>
+        </div>
+        <div class="rounded-xl bg-white/5 ring-1 ring-white/10">
+          <button class="faq-toggle w-full flex items-center justify-between px-5 py-4 text-left">
+            <span class="font-medium">Do packages include hotel pickup?</span>
+            <i data-lucide="plus" class="h-5 w-5 text-neutral-400"></i>
+          </button>
+          <div class="faq-content hidden px-5 pb-5 text-sm text-neutral-300">
+            Yes, complimentary pickup within General Luna. Outside areas can be arranged for a small fee.
+          </div>
+        </div>
+        <div class="rounded-xl bg-white/5 ring-1 ring-white/10">
+          <button class="faq-toggle w-full flex items-center justify-between px-5 py-4 text-left">
+            <span class="font-medium">Is the island hopping child-friendly?</span>
+            <i data-lucide="plus" class="h-5 w-5 text-neutral-400"></i>
+          </button>
+          <div class="faq-content hidden px-5 pb-5 text-sm text-neutral-300">
+            Absolutely. We provide life vests for all ages and schedule calm-water windows for families.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / NEWSLETTER -->
+  <section id="contact" class="py-20">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-10">
+        <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-6">
+          <p class="text-xs font-medium text-emerald-300">Reach Out</p>
+          <h3 class="mt-2 text-2xl sm:text-3xl font-semibold tracking-tight">Plan Your Trip</h3>
+          <p class="mt-2 text-neutral-300">Tell us dates, group size, and wish list. We’ll tailor a quote within 24 hours.</p>
+          <form class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="sm:col-span-1">
+              <label class="text-xs text-neutral-400">Name</label>
+              <input type="text" placeholder="Your name" class="mt-1 w-full rounded-xl bg-neutral-900/60 px-4 py-3 text-sm ring-1 ring-white/10 focus:ring-emerald-400/40 outline-none">
+            </div>
+            <div class="sm:col-span-1">
+              <label class="text-xs text-neutral-400">Email</label>
+              <input type="email" placeholder="you@email.com" class="mt-1 w-full rounded-xl bg-neutral-900/60 px-4 py-3 text-sm ring-1 ring-white/10 focus:ring-emerald-400/40 outline-none">
+            </div>
+            <div class="sm:col-span-1">
+              <label class="text-xs text-neutral-400">Travel window</label>
+              <input type="text" placeholder="e.g., Jun 10–15" class="mt-1 w-full rounded-xl bg-neutral-900/60 px-4 py-3 text-sm ring-1 ring-white/10 focus:ring-emerald-400/40 outline-none">
+            </div>
+            <div class="sm:col-span-1">
+              <label class="text-xs text-neutral-400">Guests</label>
+              <input type="number" min="1" placeholder="2" class="mt-1 w-full rounded-xl bg-neutral-900/60 px-4 py-3 text-sm ring-1 ring-white/10 focus:ring-emerald-400/40 outline-none">
+            </div>
+            <div class="sm:col-span-2">
+              <label class="text-xs text-neutral-400">Message</label>
+              <textarea placeholder="What would you like to experience?" rows="4" class="mt-1 w-full rounded-xl bg-neutral-900/60 px-4 py-3 text-sm ring-1 ring-white/10 focus:ring-emerald-400/40 outline-none"></textarea>
+            </div>
+
+            <!-- Custom checkbox -->
+            <label class="sm:col-span-2 inline-flex items-center gap-3 cursor-pointer select-none">
+              <input type="checkbox" class="peer sr-only">
+              <span class="h-5 w-5 rounded-md ring-1 ring-white/15 bg-neutral-900/60 flex items-center justify-center peer-checked:bg-emerald-400 peer-checked:ring-emerald-400 transition">
+                <i data-lucide="check" class="h-3.5 w-3.5 text-neutral-900 opacity-0 peer-checked:opacity-100 transition"></i>
+              </span>
+              <span class="text-xs text-neutral-300">I agree to the terms and privacy policy.</span>
+            </label>
+
+            <div class="sm:col-span-2">
+              <button type="submit" class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-emerald-400 to-sky-500 px-5 py-3 text-sm font-semibold text-neutral-950 tracking-tight hover:from-emerald-300 hover:to-sky-400 transition">
+                Send Request
+                <i data-lucide="send" class="h-4 w-4"></i>
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <div class="flex flex-col gap-6">
+          <div class="rounded-2xl overflow-hidden ring-1 ring-white/10">
+            <img src="28.jpg" alt="Siargao road" class="h-64 w-full object-cover">
+          </div>
+          <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-6">
+            <h4 class="text-lg font-semibold tracking-tight">Join Our Island Letter</h4>
+            <p class="mt-1 text-sm text-neutral-300">Trip alerts, tide tips, and new openings—monthly.</p>
+            <div class="mt-4 flex flex-col sm:flex-row gap-3">
+              <input type="email" placeholder="you@email.com" class="flex-1 rounded-xl bg-neutral-900/60 px-4 py-3 text-sm ring-1 ring-white/10 focus:ring-emerald-400/40 outline-none">
+              <button class="inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-emerald-400 to-sky-500 px-5 py-3 text-sm font-semibold text-neutral-950 tracking-tight hover:from-emerald-300 hover:to-sky-400 transition">
+                Subscribe <i data-lucide="mail" class="h-4 w-4"></i>
+              </button>
+            </div>
+            <p class="mt-3 text-xs text-neutral-400">No spam. Unsubscribe anytime.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div>
+          <div class="flex items-center gap-3">
+            <div class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-gradient-to-br from-emerald-400 to-cyan-500 ring-1 ring-white/20 shadow-lg shadow-emerald-500/20">
+              <i data-lucide="waves" class="h-5 w-5 text-neutral-900"></i>
+            </div>
+            <span class="text-lg font-semibold tracking-tight">Siargao</span>
+          </div>
+          <p class="mt-3 text-sm text-neutral-300">Independent specialists crafting authentic island holidays since 2010.</p>
+        </div>
+        <div>
+          <h5 class="text-sm font-semibold tracking-tight">Explore</h5>
+          <ul class="mt-3 space-y-2 text-sm text-neutral-300">
+            <li><a href="#destinations" class="hover:text-white/90">Destinations</a></li>
+            <li><a href="#experiences" class="hover:text-white/90">Experiences</a></li>
+            <li><a href="#gallery" class="hover:text-white/90">Gallery</a></li>
+            <li><a href="#stories" class="hover:text-white/90">Stories</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="text-sm font-semibold tracking-tight">Support</h5>
+          <ul class="mt-3 space-y-2 text-sm text-neutral-300">
+            <li><a href="#contact" class="hover:text-white/90">Contact</a></li>
+            <li><a href="#" class="hover:text-white/90">Travel Insurance</a></li>
+            <li><a href="#" class="hover:text-white/90">Safety &amp; Eco</a></li>
+            <li><a href="#" class="hover:text-white/90">Terms &amp; Privacy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="text-sm font-semibold tracking-tight">Social</h5>
+          <div class="mt-3 flex items-center gap-3">
+            <a href="#" class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-white/5 ring-1 ring-white/10 hover:bg-white/10 transition"><i data-lucide="instagram" class="h-5 w-5"></i></a>
+            <a href="#" class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-white/5 ring-1 ring-white/10 hover:bg-white/10 transition"><i data-lucide="facebook" class="h-5 w-5"></i></a>
+            <a href="#" class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-white/5 ring-1 ring-white/10 hover:bg-white/10 transition"><i data-lucide="youtube" class="h-5 w-5"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="mt-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-neutral-400">
+        <p>© <span id="year"></span> Siargao Travel Co. All rights reserved.</p>
+        <p>Made with care for ocean lovers.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    // Activate lucide icons
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+    });
+
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
+
+    // Navbar blur on scroll
+    const nav = document.getElementById('site-nav');
+    const applyNavStyle = () => {
+      const scrolled = window.scrollY > 8;
+      nav.className = scrolled
+        ? 'fixed inset-x-0 top-0 z-50 transition-all bg-neutral-950/70 backdrop-blur supports-[backdrop-filter]:bg-neutral-950/50 border-b border-white/10'
+        : 'fixed inset-x-0 top-0 z-50 transition-all';
+    };
+    applyNavStyle();
+    window.addEventListener('scroll', applyNavStyle);
+
+    // Hero thumbnail interactions
+    const featureImage = document.getElementById('featureImage');
+    const thumbButtons = document.querySelectorAll('[data-img]');
+    thumbButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const img = btn.getAttribute('data-img');
+        const title = btn.getAttribute('data-title') || 'Siargao';
+        const sub = btn.getAttribute('data-sub') || '';
+        const card = btn.closest('.lg\\:col-span-5') || document;
+        if (featureImage && img) {
+          featureImage.src = img;
+        }
+        const titleEl = document.querySelector('#home h3');
+        const subEl = document.querySelector('#home p.text-sm.text-neutral-300');
+        if (titleEl) titleEl.textContent = title;
+        if (subEl) subEl.textContent = sub;
+      });
+    });
+
+    // Chart.js visitors trend
+    const ctx = document.getElementById('visitorsChart');
+    if (ctx) {
+      const gradient = ctx.getContext('2d').createLinearGradient(0, 0, 0, 200);
+      gradient.addColorStop(0, 'rgba(16,185,129,0.35)');
+      gradient.addColorStop(1, 'rgba(16,185,129,0.0)');
+      new Chart(ctx, {
+        type: 'line',
+        data: {
+          labels: ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],
+          datasets: [{
+            label: 'Interest',
+            data: [45,52,70,78,85,88,92,98,96,90,80,60],
+            tension: 0.35,
+            borderColor: '#34d399',
+            borderWidth: 2,
+            fill: true,
+            backgroundColor: gradient,
+            pointRadius: 0,
+            pointHoverRadius: 3
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false }, tooltip: { mode: 'index', intersect: false, backgroundColor: 'rgba(17,24,39,0.9)', padding: 10, borderColor: 'rgba(255,255,255,0.1)', borderWidth: 1 } },
+          scales: {
+            x: { grid: { color: 'rgba(255,255,255,0.06)' }, ticks: { color: 'rgba(255,255,255,0.6)', font: { family: 'Inter', weight: 500 } } },
+            y: { grid: { color: 'rgba(255,255,255,0.06)' }, ticks: { color: 'rgba(255,255,255,0.6)', font: { family: 'Inter', weight: 500 }, callback: (v) => v + '%' } }
+          }
+        }
+      });
+    }
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-toggle').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const wrap = btn.parentElement;
+        const content = wrap.querySelector('.faq-content');
+        const icon = btn.querySelector('[data-lucide]');
+        const isOpen = !content.classList.contains('hidden');
+        document.querySelectorAll('.faq-content').forEach(c => c.classList.add('hidden'));
+        document.querySelectorAll('.faq-toggle [data-lucide]').forEach(ic => ic.setAttribute('data-lucide', 'plus'));
+        if (!isOpen) {
+          content.classList.remove('hidden');
+          icon.setAttribute('data-lucide', 'minus');
+          if (window.lucide) lucide.createIcons();
+        } else {
+          icon.setAttribute('data-lucide', 'plus');
+          if (window.lucide) lucide.createIcons();
+        }
+      });
+    });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body></html>
